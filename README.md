@@ -1145,4 +1145,4 @@
 | motionvariants | A curated collection of handmade, free, and ready-to-use Framer Motion animations and variants, simplifying integration for stunning visual effects. | [Github](https://github.com/chrisabdo/motionvariants) | [Demo](https://variantvault.vercel.app) | ★976 |
 | pqoqubbw | An open-source (MIT License) collection of smooth, beautifully crafted animated icons, built with motion and lucide, for enhancing your projects. |  | [Demo](https://icons.pqoqubbw.dev/) |  |
 | tailwindcss-motion | An intuitive animation library for Tailwind CSS, offering a straightforward syntax, comprehensive features, and extensive customization options for developers. |  | [Demo](https://rombo.co/tailwind/) |  |
-
+| VibeFather Motion & UI | 100+ 60fps interactive motion & video effects (WebM/PNG, HyperFrames, Remotion) plus playable shadcn/ui components and 80 free DESIGN.md themes. | [Github](https://github.com/liyupi/vibefather) | [Demo](https://vibefather.ai/motion) | ★72 |
